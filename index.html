@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Shoppy</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div id="header">
+        <div class="row">
+           
+            <div class="col logo">
+                <a href="#">
+                    <div class="row">
+                        <div class="col">
+                            <h1>
+                                <span class="title_red_letter">G</span>rocery 
+                                <span class="title_red_letter">S</span>hoppy
+                            </h1>
+                        </div>
+                        <div class="col">
+                            <img src="icon.jpeg" alt="Logo">
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col user_section">
+                <div class="row user_nav">
+
+                    <ul>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Shop Locator</a></li>
+                        <li><a href="#"><i class="fas fa-truck"></i> Track Order</a></li>
+                        <li><a href="#"><i class="fas fa-phone"></i> 001 234 5678</a></li>
+                        <li><a href="#"><i class="fas fa-unlock"></i> Sign In</a></li>
+                        <li><a href="#"><i class="fas fa-edit"></i> Sign Up</a></li>
+                    </ul>
+                </div>
+  
+                
+                <div class="row">
+                    <div class="col search">
+                        <form action="#">
+                            <input type="text" placeholder="How can we help you today?">
+                            <button type="submit"><i class="fas fa-search"></i></button>
+                        </form>
+                    </div>
+                    <div class="col cart">
+                        <button class="btn"><i class="fas fa-cart-arrow-down"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav id="main-navigation">
+        <div class="container">
+            <div class="row justify-between">
+                <div class="col col-1">
+                    <select>
+                        <option>All Categories</option>
+                        <option value="Kitchen">Kitchen</option>
+                        <option value="hh">Household</option>
+                        <option value="sb">Snacks & Beverages</option>
+                        <option value="">Personal Care</option>
+                    </select>
+                </div>
+                <div class="col col-2">
+                    <ul class="row">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li class="dropdown"><a href="#">Kitchen</a></li>
+                        <li class="dropdown"><a href="#">Household</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li class="dropdown"><a href="#">Pages</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CONTENT -->
+    <div id="content">
+        <div class="container">
+            <h2 class="title">
+                Our Top Products 
+                <span class="icons"><i></i><i></i><i></i></span>
+            </h2>
+
+            <div class="row">
+                <!-- Sidebar -->
+                <div class="col col-1" id="sidebar">
+                    <div class="widgets">
+                        <div class="widget">
+                            <h3>Search Here</h3>
+                            <div class="form">
+                                <form action="#">
+                                    <input type="text" placeholder="Product Name">
+                                    <button type="submit" class="btn-1"><i class="fas fa-angle-right"></i></button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div class="widget">
+                            <h3>Price Range</h3>
+                            <p><output>Rs.541 - Rs.1000</output></p>
+                            <input type="range">
+                        </div>
+
+                        <div class="widget">
+                            <h3>Food Preference</h3>
+                            <ul>
+                                <li><input type="checkbox" id="veg"><label for="veg">Vegetarian</label></li>
+                                <li><input type="checkbox" id="non-veg"><label for="non-veg">Non-Vegetarian</label></li>
+                            </ul>
+                        </div>
+
+                        <div class="widget">
+                            <h3>Discount</h3>
+                            <ul>
+                                <li><input type="checkbox" id="d1"><label for="d1">5% or more</label></li>
+                                <li><input type="checkbox" id="d2"><label for="d2">10% or more</label></li>
+                                <li><input type="checkbox" id="d3"><label for="d3">20% or more</label></li>
+                            </ul>
+                        </div>
+
+                        <div class="widget">
+                            <h3>Customer Review</h3>
+                            <ul class="reviews">
+                                <li><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>5.0</span></li>
+                                <li><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>4.0</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side Products -->
+               <div class="col col-2">
+    <main id="main">
+        <section class="products">
+            <h2>Top Products</h2>
+            <div class="row">
+                
+                <!-- Product 1 -->
+                <div class="col">
+                    <div class="box">
+                        <div class="new"><span>New</span></div>
+                        <div class="image">
+                            <a href="#"><img src="Almonds.jpeg" alt="Almonds"></a>
+                           
+                        </div>
+                        <div class="desc">
+                            <p>Almonds 100g</p>
+                            <p><span>Rs.149.00</span> <del>Rs.280.00</del></p>
+                            <button class="btn-1">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col">
+                    <div class="box">
+                        <div class="new"><span>New</span></div>
+                        <div class="image">
+                            <a href="#"><img src="coffee.jpeg" alt="Coffee"></a>
+                            
+                        </div>
+                        <div class="desc">
+                            <p>Coffee 200g</p>
+                            <p><span>Rs.1000.00</span> <del>Rs.1500.00</del></p>
+                            <button class="btn-1">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- Product 3 (NEW Tea Product) -->
+                <div class="col">
+                    <div class="box">
+                        <div class="new"><span>New</span></div>
+                        <div class="image">
+                            <a href="#"><img src="Tata Tea Premium.jpeg" alt="Tea"></a>
+                        </div>
+                        <div class="desc">
+                            <p>Tea 250g</p>
+                            <p><span>Rs.350.00</span> <del>Rs.500.00</del></p>
+                            <button class="btn-1">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                            </div>
+                        </section>
+                    </main>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
